@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ParBa - Votre assistante !</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+             <img src="images/ParBa.png" alt="">
+            <nav>
+                <ul>
+                    <li><a href="#accueil" class="nav-link active">Accueil</a></li>
+                    <li><a href="#apropos" class="nav-link">À propos</a></li>
+                    <li><a href="#partenaire" class="nav-link">Partenaire</a></li>
+                    <li><a href="#temoignage" class="nav-link">Témoignage</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="auth-buttons">
+                <a href="#" class="btn-connexion">Connexion</a>
+                <a href="#" class="btn-inscription">Inscription</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <p class="subtitle">Votre assistante !</p>
+                    <h1>ParBa</h1>
+                    <p class="description">La gestion des remplacements est devenue un enjeu structurant pour les établissements sanitaires et médico-sociaux.</p>
+                    <div class="hero-buttons">
+                        <a href="#" class="btn-primary">Commencer</a>
+                        <a href="#" class="btn-secondary">Mon réseau ✓</a>
+                    </div>
+                </div>
+
+                
+                <div class="hero-image">
+                    <img src="images/Tech Life Remote Life.png" alt="Illustration ParBa">
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="apropos">
+        <div class="container">
+            <h2>ParBa</h2>
+            <p class="about-intro">La gestion des remplacements est devenue un enjeu structurant pour les établissements sanitaires et médico-sociaux.</p>
+            
+            <div class="about-content">
+                <p>Face à l'absentéisme et ou l'accroissement temporaire d'activité imprévisible dans le temps, la gestion des remplacements est devenue un enjeu structurant pour les établissements sanitaires et médico-sociaux. Les outils actuels sont chronophages et peu efficients. Parba propose une solution digitale simple et efficace, adaptée aux besoins de toutes les structures.</p>
+                
+                <p>ParBa a été pensé pour révolutionner la gestion des ressources humaines dans la santé. Cette solution de pilotage des absences et des remplacements de personnel, 100% en ligne permet aux établissements sanitaires et médico-sociaux de gérer leur personnel (agents, salariés et vacataires).</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partners Section -->
+    <section class="partners" id="partenaire">
+        <div class="container">
+            <h2>Nos partenaires</h2>
+            <div class="partners-slider">
+                <button class="slider-btn prev">‹</button>
+                <div class="partners-logos">
+                    <div class="partner-logo">
+                        <img src="images/BOOSTER LOGO-2.png" alt="">
+                    </div>
+                    <div class="partner-logo">
+                        <img src="images/BOOSTER LOGO.png" alt="">
+                    </div>
+                    <div class="partner-logo">
+                        <img src="images/logo0.png" alt="">
+                    </div>
+                </div>
+                <button class="slider-btn next">›</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="temoignage">
+        <div class="container">
+            <h2>Ils nous font confiance !</h2>
+            <div class="testimonials-slider">
+                <button class="slider-btn prev">‹</button>
+                <div class="testimonials-content">
+                    <div class="testimonial-card">
+                        <img src="images/Ellipse 1.png" alt="Adams Smith">
+                        <div class="testimonial-card-content">
+                            <h3>Adams Smith</h3>
+                            <p class="position">General manager</p>
+                            <p class="testimonial-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean id in posuere id leo, auctor aliquam feugiat fermentum. Aliquam integer ullamcorper tortor ac quis tortor. Pulvinar nisl sed.</p>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <img src="images/Ellipse 2.png" alt="Juliette Faye">
+                        <div class="testimonial-card-content">
+                            <h3>Juliette Faye</h3>
+                            <p class="position">Self Care</p>
+                            <p class="testimonial-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean id in posuere id leo, auctor aliquam feugiat fermentum. Aliquam integer ullamcorper tortor ac quis tortor. Pulvinar nisl sed.</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="slider-btn next">›</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2>Contact</h2>
+            <form class="contact-form">
+                <div class="form-group">
+                    <label for="nom">Nom complet</label>
+                    <input type="text" id="nom" name="nom" required>
+                </div>
+                <div class="form-group">
+                    <label for="structure">Structure</label>
+                    <input type="text" id="structure" name="structure" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Adresse mail</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>ParBa</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc auctor est et ultricies. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc auctor est et ultricies.</p>
+                </div>
+                <div class="footer-column">
+                    <h3>A Propos</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Euismod dignissim tortor nam tincidunt donec. Vulputate tortor nulla aliquam sed scelerisque. Nunc, diam vestibulum purus eu. Eu placerat vitae at.</p>
+                </div>
+                <div class="footer-social">
+                    <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-social-bottom">
+                    <a href="#" class="social-icon-bottom"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-icon-bottom"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-icon-bottom"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-icon-bottom"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
